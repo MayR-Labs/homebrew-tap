@@ -4,21 +4,21 @@ cask "secureflow" do
 
   on_macos do
     on_arm do
-      sha256 "f9c0eb392d1726b3b180ae9571846c40ff004e3b02cd7127f7659b7f86bfa244"
+      sha256 "345d68bdc17a6828d1913510ebf28747676b075b54ebe6ecca2af1f6a1bf00c2"
       url "https://github.com/MayR-Labs/secureflow-go/releases/download/v#{version}/secureflow_#{version}_darwin_arm64.tar.gz"
     end
     on_intel do
-      sha256 "7d65a584a7358367f33deaab6ea2655331dded597abbf130f7643ece1d066d24"
+      sha256 "560437a2c90675f1e425d8df7e39e19684b09c98799cb8accf3b7bb377b94789"
       url "https://github.com/MayR-Labs/secureflow-go/releases/download/v#{version}/secureflow_#{version}_darwin_amd64.tar.gz"
     end
   end
   on_linux do
     on_arm do
-      sha256 "1c9befba59abda7ea1b92fb51cf53215672654ac345a5abaf88da457f67fca1e"
+      sha256 "fc464d6480aae6360a7a4845cff3ac18e2b3df9b7b0ca858fc7cde4eb94273b9"
       url "https://github.com/MayR-Labs/secureflow-go/releases/download/v#{version}/secureflow_#{version}_linux_arm64.tar.gz"
     end
     on_intel do
-      sha256 "74206d2b5389289df151e838d138846a0b57ae8815ac5720f1676f40760c9f6b"
+      sha256 "2c619e491bd0d7bf2adf2fb5945c9370dd2374a216baa8265a99d6cd249c70c7"
       url "https://github.com/MayR-Labs/secureflow-go/releases/download/v#{version}/secureflow_#{version}_linux_amd64.tar.gz"
     end
   end
