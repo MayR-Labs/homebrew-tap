@@ -4,21 +4,21 @@ cask "shipcase" do
 
   on_macos do
     on_arm do
-      sha256 "3da3405dc36dfdb3fc70430864c81e3371d0fdc3fa494538142954d76629f4d3"
+      sha256 "9baea7baff2bef3bf3d05fbaafe48c5b15605262e443bb3cdff6995d96414137"
       url "https://github.com/MayR-Labs/shipcase-go/releases/download/v#{version}/shipcase_#{version}_darwin_arm64.tar.gz"
     end
     on_intel do
-      sha256 "22a6744de3e8787f3d99a3378a45739c46db9bb744e9617ac0117589e5bb9260"
+      sha256 "1a3e41e9e5f1be8f105f151d16277cbb0ad6440932ba720f0011516a5092e8c2"
       url "https://github.com/MayR-Labs/shipcase-go/releases/download/v#{version}/shipcase_#{version}_darwin_amd64.tar.gz"
     end
   end
   on_linux do
     on_arm do
-      sha256 "05048bac57f2104eb22dd4a9e3bc073ef313deb2e5b79bb354093bf4fd0215e4"
+      sha256 "4d884953f326e1ad6a1675d810c2fccfaa7d817b73fe6a99e70a1a987da39508"
       url "https://github.com/MayR-Labs/shipcase-go/releases/download/v#{version}/shipcase_#{version}_linux_arm64.tar.gz"
     end
     on_intel do
-      sha256 "45e56ac16244eff6d9cf8178d0caecb2c1e1de860355847983dc9dff105c181e"
+      sha256 "d33b93246f15e85f77c049da835c4a56cf9673070003a34adaa0a25a67496601"
       url "https://github.com/MayR-Labs/shipcase-go/releases/download/v#{version}/shipcase_#{version}_linux_amd64.tar.gz"
     end
   end
